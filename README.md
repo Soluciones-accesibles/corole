@@ -81,3 +81,5 @@ Usa estos componentes de código abierto:
 - Salamander Grand Piano V2 (Yamaha C5), grabado por Alexander Holm, licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); muestras tomadas de [Tone.js audio](https://github.com/Tonejs/audio).
 - Coro «Aah» y «Ooh» del banco de sonidos MS Basic de [MuseScore](https://github.com/musescore/MuseScore/tree/master/share/sound) (MuseScore_General de S. Christian Collins, basado en FluidR3 de Frank Wen y FluidR3Mono de Michael Cowgill), licencia MIT; aviso completo en `fuente/datos/coro/LICENCIA-MS-Basic.md`.
 - Tipografía [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), del Braille Institute (SIL Open Font License).
+
+Contacto: Soluciones Accesibles, solucionesaccesibles@hotmail.com
